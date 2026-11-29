@@ -91,8 +91,8 @@ test("studio_link and list_styles need no key", async () => {
   const link = await tools.studio_link({ style: "karaoke" }, {});
   assert.ok(!link.isError && link.text.includes("https://cuecaps.com/studio?style=karaoke"), link.text);
   const styles = JSON.parse((await tools.list_styles({}, {})).text);
-  assert.equal(styles.length, 18);
-  assert.deepEqual(styles.filter((s) => s.creator).map((s) => s.id), ["spotlight", "hype", "sweep", "neon", "retro"]);
+  assert.equal(styles.length, 20);
+  assert.deepEqual(styles.filter((s) => s.creator).map((s) => s.id), ["spotlight", "hype", "sweep", "neon", "retro", "stack", "aurora"]);
   assert.deepEqual(Object.keys(styles[0]), ["id", "name", "look"]);
 });
 
@@ -348,7 +348,7 @@ test("the look the user describes goes into the link and into caption_video's st
     "https://cuecaps.com/studio?style=bold&font=Bebas+Neue&color=white&highlight=ffe14d&mark=grow&anim=bounce&case=upper&size=125&voice=1&src=assistant");
   assert.equal(JSON.parse(await link({ voice: false })).url, "https://cuecaps.com/studio?src=assistant");
   for (const [args, says] of [[{ font: "Comic Sans" }, /font must be one of/], [{ color: "chartreuse" }, /color must be a hex color/], [{ highlight: "#12345" }, /highlight must be a hex color/],
-    [{ size: 300 }, /from 50 to 200/], [{ voice: "yes" }, /voice must be true or false/], [{ anim: "spin" }, /anim must be one of/]]) {
+    [{ size: 300 }, /from 50 to 200/], [{ voice: "yes" }, /voice must be true or false/], [{ anim: "wave" }, /anim must be one of/]]) {
     const r = await tools.studio_link(args, {});
     assert.equal(r.isError, true, JSON.stringify(args));
     assert.match(r.text, says);

@@ -28,8 +28,8 @@ const LINK = {
   color: { type: "string", pattern: COLOR, description: `Text color: a hex value such as #FFFFFF, or ${COLOR_NAMES.join(", ")}.` },
   highlight: { type: "string", pattern: COLOR, description: "Color of the word being spoken, as a hex value or a color name. A style that doesn't color the spoken word starts to." },
   emphasis: { type: "string", pattern: COLOR, description: "Color of the key words the studio picks for emphasis, as a hex value or a color name." },
-  mark: { type: "string", enum: MARKS, description: "How the spoken word stands out: color it, a box behind it, grow it, dim the words not yet spoken, reveal words as they are spoken, or none." },
-  anim: { type: "string", enum: ANIMS, description: "How each caption comes in: pop, punch (slams down from large), bounce, rise, slide, fade, focus (from a blur), typewriter (letter by letter) or none." },
+  mark: { type: "string", enum: MARKS, description: "How the spoken word stands out: color it, a box behind it, grow it, underline it, circle it, dim the words not yet spoken, dim every other word (solo), reveal words as they are spoken, or none." },
+  anim: { type: "string", enum: ANIMS, description: "How each caption comes in: pop, punch (slams down from large), bounce, rise, slide, fade, focus (from a blur), typewriter (letter by letter), slam (lands and shakes), flicker (like a neon light), spin or none." },
   case: { type: "string", enum: CASES, description: "Letter case: upper for capitals, lower, or as-spoken." },
   size: { type: "integer", minimum: 50, maximum: 200, description: "Caption size as a percent of the style's own: 125 for bigger, 80 for smaller." },
 };
@@ -48,7 +48,7 @@ const annotations = (title, { readOnly, idempotent, network }) => ({ title, read
 export const TOOLS = [
   {
     name: "list_styles",
-    description: "Lists the 10 Cuecaps caption styles, each with the id to pass as style to caption_video or studio_link, its name and how it looks. The list is fixed and needs no key. Call it when the user hasn't picked a style or asks what the styles look like.",
+    description: "Lists the 20 Cuecaps caption styles, each with the id to pass as style to caption_video or studio_link, its name and how it looks. The list is fixed and needs no key. Call it when the user hasn't picked a style or asks what the styles look like.",
     inputSchema: schema({}),
     annotations: annotations("List caption styles", { readOnly: true, idempotent: true, network: false }),
   },
