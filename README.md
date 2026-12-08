@@ -92,10 +92,10 @@ code such as `es`; `auto` lets cloud transcription detect it). Each tool's schem
 Both also take the look the user describes, on top of the style, so the captions come out the way they asked:
 `font` (any of the studio's 24 fonts, such as `Bebas Neue`), `color` (the text), `highlight` (the word being spoken)
 and `emphasis` (key words), each as a hex value or `white`, `black`, `yellow`, `gold`, `orange`, `red`, `pink`,
-`purple`, `blue`, `cyan`, `green` or `lime`; `mark` (`color`, `box`, `grow`, `dim`, `reveal` or `none`); `anim`
-(`pop`, `punch`, `bounce`, `rise`, `slide`, `fade`, `focus`, `typewriter` or `none`); `case` (`upper`, `lower` or
+`purple`, `blue`, `cyan`, `green` or `lime`; `mark` (`color`, `box`, `grow`, `underline`, `circle`, `dim`, `solo`, `reveal` or `none`); `anim`
+(`pop`, `punch`, `bounce`, `rise`, `slide`, `fade`, `focus`, `typewriter`, `slam`, `flicker`, `spin` or `none`); `case` (`upper`, `lower` or
 `as-spoken`) and `size` (50 to 200, a percent of the style's size). `studio_link` also takes `voice: true`, which
-removes background noise from the voice once the words are found (Chrome or Edge on a computer). Its links end in
+removes background noise from the voice once the words are found, on your own computer or phone. Its links end in
 `src=assistant`, so the studio opens with a preview of the captions in that look and says the assistant set it up.
 
 `transcribe` and `caption_video` also take:

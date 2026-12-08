@@ -58,7 +58,7 @@ export const TOOLS = [
     inputSchema: schema({
       ...LINK,
       // Only in the link: Clean up voice runs on a graphics card, which the headless studio of caption_video doesn't have.
-      voice: { type: "boolean", description: "true removes background noise, music and room sound from the voice once the words are found (Clean up voice, a Fast edit tool; Chrome or Edge on a computer, after a one-time 130 MB download)." },
+      voice: { type: "boolean", description: "true removes background noise, music and room sound from the voice once the words are found (Clean up voice, a Fast edit tool; runs on the user's own computer or phone after a one-time download)." },
     }),
     annotations: annotations("Make a studio link", { readOnly: true, idempotent: true, network: false }),
   },
