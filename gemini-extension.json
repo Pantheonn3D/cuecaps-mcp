@@ -1,6 +1,6 @@
 {
   "name": "cuecaps",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Animated word-by-word captions and automatic cuts for TikTok, YouTube Shorts and Reels, plus studio links for dubbing into 90+ languages. Hosted Cuecaps MCP server: no install, no key.",
   "mcpServers": {
     "cuecaps": {
