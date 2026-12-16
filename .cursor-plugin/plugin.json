@@ -2,7 +2,7 @@
   "name": "cuecaps",
   "displayName": "Cuecaps",
   "version": "0.4.0",
-  "description": "Animated word-by-word captions for TikTok, YouTube Shorts and Reels, plus Fast edit cuts for dead space, filler words and retakes. Hosted MCP server, no key needed.",
+  "description": "Animated word-by-word captions for TikTok, YouTube Shorts and Reels in 20 styles, cuts for dead space, filler words and retakes, and studio links for dubbing into 90+ languages. Hosted MCP server, no key needed.",
   "author": {
     "name": "Cuecaps",
     "email": "support@cuecaps.com"
@@ -10,6 +10,6 @@
   "homepage": "https://cuecaps.com/ai-assistants",
   "repository": "https://github.com/Pantheonn3D/cuecaps-mcp",
   "license": "MIT",
-  "keywords": ["captions", "subtitles", "video", "transcription", "tiktok", "youtube-shorts", "reels", "mcp", "skills"],
+  "keywords": ["captions", "auto-captions", "subtitles", "video", "video-editing", "silence-removal", "dubbing", "teleprompter", "transcription", "tiktok", "youtube-shorts", "reels", "mcp", "skills"],
   "logo": "assets/logo.svg"
 }

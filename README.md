@@ -1,5 +1,9 @@
 # cuecaps-mcp
 
+[![Cuecaps MCP connector](https://glama.ai/mcp/connectors/io.github.Pantheonn3D/cuecaps-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Pantheonn3D/cuecaps-mcp)
+
+![The Cuecaps studio with Comic captions on a cooking video](https://raw.githubusercontent.com/Pantheonn3D/cuecaps-mcp/main/assets/cuecaps-studio.png)
+
 Caption a video or audio file on your computer from Claude Code, Cursor, Claude Desktop or any MCP client. Ask "caption
 talk.mp4 in Karaoke and give me the MP4" and `talk.captions.mp4` lands next to the original. Ask it to cut the pauses
 too, and Fast edit trims the dead space, filler words and retakes before the captions render. The server drives the
@@ -42,6 +46,20 @@ use this package (below).
   [llms-install.md](llms-install.md).
 
 Setup for every client: [cuecaps.com/ai-assistants](https://cuecaps.com/ai-assistants).
+
+## What else the studio does
+
+A studio link opens the whole of [Cuecaps](https://cuecaps.com), so the same video can go further:
+
+- **Dub it** into 90+ languages in the speaker's own voice, with the music kept and captions to match:
+  `https://cuecaps.com/studio?task=dub&to=es` opens it set up for Spanish.
+- **Record it** with a free [teleprompter](https://cuecaps.com/tools/teleprompter) that follows your voice. The take
+  opens with its captions on.
+- **Cut it** by removing pauses, filler words and retakes, or by hand, and level and clean up the voice.
+- **Sharpen it** with 2x AI upscaling and 60 fps on your own graphics card.
+- **Ask for changes** in plain words: the built-in assistant shows each edit before and after.
+
+![Fast edit cutting the pauses out of a video](https://raw.githubusercontent.com/Pantheonn3D/cuecaps-mcp/main/assets/cuecaps-cuts.png)
 
 ## Requirements
 

@@ -13,6 +13,8 @@ Instructions for coding agents working in this repository or using the Cuecaps M
 - In the studio, the export also gives ASS karaoke subtitles and, with Fast edit on, EDL and FCPXML cut lists for
   Premiere Pro, DaVinci Resolve and Final Cut Pro. A page driving the studio can read them from
   `window.cuecaps.assText()` and `window.cuecaps.cutLists()`.
+- To dub a video, give the user `https://cuecaps.com/studio?task=dub&to=es` (`to` is the language code, 90+ languages,
+  the speaker's own voice). To record a script, https://cuecaps.com/tools/teleprompter follows the reader's voice, free.
 - Don't use it to transcribe text-only content or to generate video.
 
 ## Working on this repository

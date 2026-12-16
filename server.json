@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Pantheonn3D/cuecaps-mcp",
   "title": "Cuecaps",
-  "description": "Animated word-by-word captions for your video and audio files, rendered on your machine by Cuecaps.",
+  "description": "Animated word-by-word captions and automatic cuts for video files, rendered on your own machine.",
   "repository": {
     "url": "https://github.com/Pantheonn3D/cuecaps-mcp",
     "source": "github"

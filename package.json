@@ -2,7 +2,7 @@
   "name": "cuecaps-mcp",
   "version": "0.4.0",
   "mcpName": "io.github.Pantheonn3D/cuecaps-mcp",
-  "description": "Caption video and audio files with Cuecaps from any MCP client, rendered on your computer. Hosted, no install: https://cuecaps.com/mcp",
+  "description": "Animated word-by-word captions and automatic cuts for video files from Claude, Cursor or any MCP client, rendered on your computer. Hosted, no install: https://cuecaps.com/mcp",
   "keywords": [
     "mcp",
     "mcp-server",
@@ -15,7 +15,14 @@
     "srt",
     "vtt",
     "tiktok",
-    "youtube-shorts"
+    "youtube-shorts",
+    "auto-captions",
+    "animated-captions",
+    "silence-removal",
+    "video-editing",
+    "reels",
+    "claude",
+    "cursor"
   ],
   "homepage": "https://cuecaps.com/ai-assistants",
   "author": "Pantheon3D",

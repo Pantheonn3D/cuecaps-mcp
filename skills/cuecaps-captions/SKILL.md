@@ -1,11 +1,11 @@
 ---
 name: cuecaps-captions
-description: Add animated word-by-word captions to a video or audio file with Cuecaps, and optionally cut dead space, filler words and retakes. Use when the user wants captions or subtitles on a TikTok, YouTube Short, Reel or YouTube video, a transparent caption overlay for Premiere Pro, DaVinci Resolve or Final Cut Pro, an SRT or VTT file, or wants the pauses cut out of a talking clip.
+description: Add animated word-by-word captions to a video or audio file with Cuecaps, and optionally cut dead space, filler words and retakes. Use when the user wants captions or subtitles on a TikTok, YouTube Short, Reel or YouTube video, a transparent caption overlay for Premiere Pro, DaVinci Resolve or Final Cut Pro, an SRT or VTT file, wants the pauses cut out of a talking clip, or wants a video dubbed into another language.
 ---
 
 # Captions with Cuecaps
 
-Cuecaps finds every spoken word, times it to the frame and renders it in one of 10 animated styles. The video is
+Cuecaps finds every spoken word, times it to the frame and renders it in one of 20 animated styles. The video is
 rendered on the user's machine, never uploaded.
 
 ## Pick the route
@@ -28,13 +28,20 @@ rendered on the user's machine, never uploaded.
   jump cuts), `norm` (-14 LUFS), or `["all"]`.
 - The look, on top of the style, so the captions come out as the user described them: `font` (one of 24, such as
   `Bebas Neue`), `color` (text), `highlight` (the spoken word) and `emphasis` (key words) as hex or a color name,
-  `mark` (`color`, `box`, `grow`, `dim`, `reveal`, `none`), `anim` (`pop`, `punch`, `bounce`, `rise`, `slide`,
-  `fade`, `focus`, `typewriter`, `none`), `case` (`upper`, `lower`, `as-spoken`) and `size` (50 to 200 percent).
+  `mark` (`color`, `box`, `grow`, `underline`, `circle`, `dim`, `solo`, `reveal`, `none`), `anim` (`pop`, `punch`,
+  `bounce`, `rise`, `slide`, `fade`, `focus`, `typewriter`, `slam`, `flicker`, `spin`, `none`), `case` (`upper`, `lower`, `as-spoken`) and `size` (50 to 200 percent).
 - `voice: true` (`studio_link` only): removes background noise once the words are found.
 - `output` (local only): `mp4` burned in, `mov` or `webm` transparent overlay for an editor, `srt` or `vtt`.
 - In the studio (the `studio_link` route), Export also offers ASS karaoke subtitles (word-by-word timing for FFmpeg,
   mpv, VLC and Aegisub) and, with Fast edit on, an EDL or FCPXML cut list that rebuilds the cut on the original
   footage in Premiere Pro, DaVinci Resolve or Final Cut Pro (Creator and Pro).
+
+## Dubbing and recording
+
+- Dub a video into another language in the speaker's own voice: give the user
+  `https://cuecaps.com/studio?task=dub&to=es` (`to` is the language code, 90+ languages, paid by the minute).
+- Record a script: https://cuecaps.com/tools/teleprompter is free, follows the reader's voice and opens the take with its
+  captions on.
 
 ## Examples
 

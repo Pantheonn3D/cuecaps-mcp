@@ -70,7 +70,7 @@ export const TOOLS = [
   },
   {
     name: "transcribe",
-    description: "Transcribes a local video or audio file and returns every word with its start and end time in seconds, plus the SRT text and the engine used. Writes no file: use caption_video when the user wants a captioned video, an overlay or a subtitle file. Needs a Creator or Pro key. engine \"cloud\" uses the plan's minutes and sends only compressed audio, deleted after transcription; \"device\" runs Whisper locally and uses none. Left unset, it picks cloud when the minutes left cover the file, else device.",
+    description: "Transcribes a local video or audio file and returns every word with its start and end time in seconds, plus the SRT text and the engine used. Writes no file: use caption_video when the user wants a captioned video, an overlay or a subtitle file. Needs a Creator or Pro key. engine \"cloud\" uses the plan's minutes and sends only compressed audio, deleted after transcription; \"device\" runs Fluid Speech Pro (or Whisper for languages it lacks) locally and uses none. Left unset, it picks cloud when the minutes left cover the file, else device.",
     inputSchema: schema(JOB, ["path"]),
     annotations: annotations("Transcribe a file", { readOnly: false, idempotent: false, network: true }),
   },
